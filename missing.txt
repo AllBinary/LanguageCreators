@@ -1,0 +1,66 @@
+#	Developer	Language
+1	Adam Clark	Coyote Apple
+2	Alberto Demichelis	Squirrel
+3	Andre Victor	FreeBASIC
+4	Antonio Linares	Harbour
+5	Bernard Carré	SPARK
+6	Boris Batkin	Daslang
+7	Brian Boutel	Haskell
+8	Brian Donnell	CLIPS
+9	Brian Fiete	Beef
+10	Calvin Rose	Janet, Fennel
+11	Chris Mallett	AutoHotkey
+12	Daniel X. Moore	Civet
+13	David Wise	Haskell
+14	Eric Gunnerson	C#
+15	fubark	Cyber
+16	Galleon	QB64 PE
+17	Gary Riley	CLIPS
+18	Gertrude Tierney	COBOL
+19	Graham Nelson	Inform 6
+20	Harlan Herrick	Fortran
+21	Holger Vötsch	Valea
+22	Howard Bromberg	COBOL
+23	Jan Arne Petersen	JRuby
+24	Jon Fairbairn	Haskell
+25	Jonathan Turner	ChaiScript, Nushell
+26	Jonathan Young	Haskell
+27	Juan Chen	F*
+28	Julian Hall	ASM
+29	Jürg Billeter	Vala
+30	Jürgen Sauermann	GNU APL
+31	Kevin Hammond	Haskell
+32	Mads Tofte	Standard ML
+33	Marshall Lochbaum	BQN / CBQN
+34	Mary Hawes	COBOL
+35	Mertcan D.	Jule
+36	Mike Reeve	Haskell
+37	Nenad Rakočević	Red
+38	Nicholas Christopoulos	SmallBASIC
+39	Norman Discount	COBOL
+40	octalide	Mach
+41	Paul Falstad	Zsh
+42	Peter Golde	C#
+43	Peter Sheridan	Fortran
+44	Peter Sollich	C#
+45	Philip Blair	Grain
+46	Richard Smith	Carbon
+47	Robert Bradshaw	Cython
+48	Robert Craig	Euphoria
+49	Robert Savely	CLIPS
+50	Rochus Keller	Oberon+
+51	Thiadmer Riemersma	Pawn
+52	Thomas Johnsson	Haskell
+53	Tom Love	Objective-C
+54	Trevor Jennings	SPARK
+55	Vernon Reeves	COBOL
+56	William Selden	COBOL
+Organizations still using jerseys
+Organization	Language
+Accellera	SystemVerilog
+Anthropic	Rattle
+IBM	VHDL
+Intermetrics	VHDL
+Oberon microsystems	Component Pascal
+Texas Instruments	VHDL
+Total remaining jersey cards: 64.
